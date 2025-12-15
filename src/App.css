@@ -36,3 +36,134 @@
     transform: rotate(360deg);
   }
 }
+
+ .css-ptdwpq-MuiPaper-root-MuiAppBar-root {
+  background-color: rgb(233, 228, 228) !important;
+    color:rgb(35, 113, 69) !important
+}
+.cont{
+  
+  padding: 15px;
+ 
+ 
+}
+
+.minnav{
+  padding: 0px;
+  margin-left: 0px;
+} 
+ /* Center the form box */
+.form-container {
+    width: 420px;
+    background: #4fb571;
+    padding: 20px 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    position: absolute;
+    right: -500px;         /* Start completely off screen */
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 80px;
+   
+
+  
+
+    animation: slidePage 0.8s ease-out forwards;
+}
+
+/* Animation */
+@keyframes slidePage {
+    0% {
+        right: -500px;       /* outside the page */
+        opacity: 0;
+    }
+    100% {
+        right: 50%;
+        transform: translate(50%, -50%);
+        opacity: 1;
+    }
+}
+.check-group {
+  display: flex;
+  justify-content: flex-start; /* left align */
+  align-items: center;
+  gap: 10px;
+}
+.form-label{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+/* Input fields */
+.form-container input {
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #320909;
+  transition: 0.3s;
+}
+
+.form-container input:focus {
+  border-color: #0d6efd;
+}
+
+/* Checkbox margin fix */
+.form-container .form-check {
+  margin-top: 10px;
+}
+
+/* Submit button */
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.form-container .btn-primary {
+    width: 25%;
+    padding: 14px;
+    background-color: #000b5e;
+    font-size: 15px;
+    border-radius: 10px;
+}
+.form-container .btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+body {
+     
+    background: #9d9d9f;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+
+}
+.form-container label {
+    font-size: 16px;
+    color: #3d3c3c;
+}
+.form-container .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25);
+}
+
+/* Animation: slide from top to bottom */
+@keyframes slideDown {
+    0% {
+        transform: translateY(-80px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Apply animation to the Navbar */
+.navbar-slide {
+    animation: slideDown 0.7s ease-out forwards;
+}
+
+/* Apply animation to Mininav */
+.mininav-slide {
+    animation: slideDown 0.9s ease-out forwards;
+}
